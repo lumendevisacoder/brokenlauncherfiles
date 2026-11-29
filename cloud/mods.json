@@ -26,7 +26,7 @@
     "Name": "BO2Z Plutonium Mod",
     "Description": "A mod that turns BO2Z into a TikTok interactive game.",
     "ThumbnailPath": "Assets/bo2zwp.png",
-    "ThumbnailUrl": "",
+    "ThumbnailUrl": "https://raw.githubusercontent.com/lumendevisacoder/brokenlauncherfiles/refs/heads/main/bo2zwp.png",
     "Version": "1.0.0",
     "DownloadUrl": "https://github.com/lumendevisacoder/brokenlauncherfiles/raw/refs/heads/main/BO2Interactive.zip",
     "Sha256": "012C547D2E0B58549C4961022094991C8DDE91A78170405977227AAF35E455A5",
