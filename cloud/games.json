@@ -1,0 +1,21 @@
+[
+  {
+    "Enabled": false,
+    "Id": "example-game",
+    "Name": "Example Game",
+    "Description": "Replace this example with a standalone Broken Games title.",
+    "ThumbnailPath": "",
+    "ThumbnailUrl": "",
+    "Version": "1.0.0",
+    "DownloadUrl": "",
+    "Sha256": "",
+    "ArchiveSubdirectory": "",
+    "ExecutablePath": "ExampleGame.exe",
+    "InstallationDirectory": "Example Game",
+    "InstallationCheckPath": "",
+    "SupportedGame": "",
+    "Category": "Standalone game",
+    "ConfigurationPath": "",
+    "TikFinityProfileUrl": ""
+  }
+]
