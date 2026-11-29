@@ -36,7 +36,7 @@
     "InstallationCheckPath": "config.json",
     "SupportedGame": "Plutonium BO2Z",
     "Category": "Interactive mod",
-    "ConfigurationPath": "config.ini",
+    "ConfigurationPath": "Configure.bat",
     "ModInstallerPath": "Install.bat",
     "ModUninstallerPath": "Uninstall.bat",
     "TikFinityProfileUrl": "https://tikfinity.com/app/p/7lLRjIiNWNr9"
