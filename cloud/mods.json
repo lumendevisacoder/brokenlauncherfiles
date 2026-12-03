@@ -43,7 +43,7 @@
   },
   {
     "Enabled": true,
-    "Id": "Rbumc-mod",
+    "Id": "rbumc-mod",
     "Name": "Replace block under player.",
     "Description": "A mod that turns Tiktok comments into blocks under your feet in minecraft.",
     "ThumbnailPath": "Assets/mc.png",
